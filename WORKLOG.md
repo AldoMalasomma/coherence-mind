@@ -1,5 +1,10 @@
 # Worklog
 
+## 2026-11-15
+- Added `/dashboard-control-center` as the public information page for the owner's private local dashboard utility.
+- Added `/dashboard-control-center/privacy` with Google Calendar-specific disclosures covering access, use, local token storage, retention, sharing, revocation, and Google Limited Use requirements.
+- Kept both routes outside the primary research navigation so the existing CoherenceMind information architecture remains unchanged.
+
 ## 2025-12-22
 - Re-pointed the site’s canonical domain to `https://www.coherencemind.net` via `astro.config.mjs`, updated canonical fallbacks on blog/note detail pages, and regenerated `public/robots.txt` so sitemap URLs match the new host.
 - Added the Lab Notes card to the homepage Ecosystem section to make `/notes` discoverable without relying on secondary CTAs.
