@@ -4,6 +4,7 @@
 - Added `/dashboard-control-center` as the public information page for the owner's private local dashboard utility.
 - Added `/dashboard-control-center/privacy` with Google Calendar-specific disclosures covering access, use, local token storage, retention, sharing, revocation, and Google Limited Use requirements.
 - Kept both routes outside the primary research navigation so the existing CoherenceMind information architecture remains unchanged.
+- Updated both pages after migrating the local integration from user OAuth to a dedicated service account with explicit calendar sharing and local key storage.
 
 ## 2025-12-22
 - Re-pointed the site’s canonical domain to `https://www.coherencemind.net` via `astro.config.mjs`, updated canonical fallbacks on blog/note detail pages, and regenerated `public/robots.txt` so sitemap URLs match the new host.

@@ -81,7 +81,7 @@ const sections = [
             <h2 class="text-base font-semibold uppercase tracking-wide text-slate-900 dark:text-white">Google user data accessed</h2>
             <p class="mt-2">The application requests only the access needed to:</p>
             <ul class="mt-3 list-disc space-y-2 pl-5">
-              <li>verify the email address of the authorised Google account;</li>
+              <li>access the calendar explicitly shared with the dedicated service account;</li>
               <li>read event titles, dates, times, durations, descriptions, and locations;</li>
               <li>create, update, and delete events in the authorised account's calendar.</li>
             </ul>
@@ -104,15 +104,15 @@ const sections = [
           <section id="storage" class="scroll-mt-28">
             <h2 class="text-base font-semibold uppercase tracking-wide text-slate-900 dark:text-white">Local storage and retention</h2>
             <p class="mt-2">
-              OAuth client credentials and access tokens are stored only on the owner's encrypted
-              or access-controlled local storage and are restricted to the local operating-system
+              The service-account key is stored only on the owner's encrypted
+              or access-controlled local storage and is restricted to the local operating-system
               account. Calendar events remain in Google Calendar and are fetched when the dashboard
               is used; the application does not maintain a remote event database or upload event
               data to this website, GitHub, Cloudflare, or Sanity.
             </p>
             <p class="mt-2">
-              Local OAuth tokens are retained until access is revoked, the integration is removed,
-              or the local credential files are deleted.
+              The local service-account key is retained until the integration is removed, the key
+              is rotated or revoked, or the local credential file is deleted.
             </p>
           </section>
 
@@ -128,10 +128,12 @@ const sections = [
           <section id="control" class="scroll-mt-28">
             <h2 class="text-base font-semibold uppercase tracking-wide text-slate-900 dark:text-white">User control and revocation</h2>
             <p class="mt-2">
-              The authorised user may revoke access at any time from the
-              <a class="underline decoration-accent underline-offset-4" href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google Account third-party connections page</a>.
-              Local credentials can also be removed from the device. Revocation prevents any
-              further Calendar API access without a new explicit consent.
+              The owner may revoke access at any time by removing the service account from the
+              calendar's sharing settings in
+              <a class="underline decoration-accent underline-offset-4" href="https://calendar.google.com/calendar/u/0/r/settings" target="_blank" rel="noopener noreferrer">Google Calendar</a>.
+              The key can also be disabled or deleted in Google Cloud and removed from the device.
+              Revocation prevents further access unless the calendar is explicitly shared again
+              and a valid key is installed locally.
             </p>
           </section>
 
