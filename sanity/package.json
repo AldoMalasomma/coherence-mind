@@ -15,10 +15,10 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/vision": "^4.22.0",
-    "react": "^19.1",
-    "react-dom": "^19.1",
-    "sanity": "^4.22.0",
+    "@sanity/vision": "6.23.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanity": "6.23.0",
     "styled-components": "^6.1.18"
   },
   "devDependencies": {
@@ -33,5 +33,17 @@
     "printWidth": 100,
     "bracketSpacing": false,
     "singleQuote": true
+  },
+  "overrides": {
+    "@oclif/core": {
+      "minimatch": "11.0.23"
+    },
+    "@vercel/frameworks": {
+      "js-yaml": "3.15.2",
+      "smol-toml": "1.9.1"
+    },
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2"
   }
 }

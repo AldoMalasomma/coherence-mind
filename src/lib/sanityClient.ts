@@ -13,7 +13,9 @@ export const sanityClient = projectId && dataset
       projectId,
       dataset,
       apiVersion,
-      useCdn: import.meta.env.PROD,
+      // Static builds should read the Content Lake directly so freshly published
+      // documents are included even while the Sanity CDN still has a cached response.
+      useCdn: false,
       token: import.meta.env.SANITY_API_READ_TOKEN
     })
   : null;
